@@ -17,13 +17,13 @@ Google Earth Engine scripts for two marine mapping projects: shallow coral reef 
 
 The script reads the coral/algae class from the Allen Coral Atlas benthic habitat layer and measures it within 500, 800, 1,000 and 1,500 m of the Orpheus, Lizard and Heron Island research stations. The dashboard also includes a chart of the top 10 countries by reef area and a CSV export.
 
-🗂️ See the app built from this code on my [Google Earth Engine ePortfolio page](https://sites.google.com/view/hariharansantosh/google-earth-engine).
+🗂️ See the app built from this code on my [Google Earth Engine ePortfolio page](https://sites.google.com/view/hariharansantosh/google-earth-engine/coral-atlas).
 
 ## Project 2: Deep Sea Ecosystems
 
 This script analyses ETOPO1 bathymetry zones against marine protected areas from the World Database on Protected Areas (WDPA, November 2026 version). The interactive app loads each zone and MPA layer when you switch it on.
 
-🗂️ See the app built from this code on my [Google Earth Engine ePortfolio page](https://sites.google.com/view/hariharansantosh/google-earth-engine).
+🗂️ See the app built from this code on my [Google Earth Engine ePortfolio page](https://sites.google.com/view/hariharansantosh/google-earth-engine/deep-sea-ecosystem).
 
 ## Get in touch
 
