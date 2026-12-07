@@ -1,4 +1,4 @@
-# Google Earth Engine: Reefs and the Deep Sea
+# Google Earth Engine
 
 Google Earth Engine scripts for two marine mapping projects: shallow coral reef habitat from the Allen Coral Atlas, and deep sea terrain and marine protected areas (MPAs). Written for the MB5370 Marine Genomics module at James Cook University.
 
