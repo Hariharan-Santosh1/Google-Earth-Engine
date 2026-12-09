@@ -15,8 +15,7 @@ Google Earth Engine scripts for two marine mapping projects: shallow coral reef 
 
 **Question:** how much reef is within snorkelling distance?
 
-The script reads the coral/algae class from the Allen Coral Atlas benthic habitat layer and measures it within 500, 800, 1,000 and 1,500 m of the Orpheus, Lizard and Heron Island research stations. The dashboard also includes a chart of the top 10 countries by reef area and a CSV export.
-
+The script reads the coral/algae class from the Allen Coral Atlas benthic habitat layer and measures it within 800 m of the Orpheus, Lizard, Heron  and other  research stations. 
 🗂️ See the app built from this code on my [Google Earth Engine ePortfolio page](https://sites.google.com/view/hariharansantosh/google-earth-engine/coral-atlas).
 
 ## Project 2: Deep Sea Ecosystems
